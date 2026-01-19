@@ -1,5 +1,5 @@
 CC=gcc
-CFLAGS := -Wall -Wextra -pedantic -O2 -g
+CFLAGS := -Wall -Wextra -pedantic -O3 -Ofast -march=native -fopenmp
 LDFLAGS := -Lraylib/lib -lraylib -lm
 INCLUDE := -Iraylib/include -Iinclude
 
